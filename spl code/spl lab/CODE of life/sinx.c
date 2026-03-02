@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+    double sinx=0,sign=1,pow=1,fact=1;
+    int i;
+    double x;
+    scanf("%lf",&x);
+    for(i=1;i<=7;i=i+2)
+    {
+        pow=pow*x;
+        sinx=sinx+(sign*pow/fact);
+        sign=-sign;
+        pow=pow*pow;
+        fact=fact*(i+1)*(i+2);
+    }
+    printf("sin%.lf=%lf",x,sinx);
+}

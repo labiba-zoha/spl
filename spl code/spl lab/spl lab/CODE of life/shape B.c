@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main()
+{
+    int i,j;
+    int n;
+    scanf("%d",&n);
+    for(i=1;i<=n;i++)
+    {
+        for(j=1;j<=n;j++)
+        {
+            if(i%2!=0||j==1||j==n)
+            printf("B");
+            else
+                printf(" ");
+        }
+        printf("\n");
+
+
+
+    }
+}
+
